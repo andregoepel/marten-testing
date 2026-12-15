@@ -6,7 +6,7 @@
   "sonarUrl": "https://sonar.andregoepel.dev/",
   "project": "marten-testing",
   "serverId": "AA2DD71C-AaFDycIuQLOXJXX6YWNZ",
-  "toolRevision": "2bcbb5b97c3e6a3f28ab5f054d6bbbcea8026f7a",
+  "toolRevision": "896603099b65d81e1ec0ed676c1f126cb8fad89b",
   "baselineAnalysisId": "e28d64b2-de9e-4bdf-b5c3-2bc47b15411b",
   "maximumRunAgeMinutes": 120,
   "evidenceLifetimeMinutes": 60,
