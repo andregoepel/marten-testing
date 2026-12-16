@@ -19,7 +19,7 @@ jobs:
 
       - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
-          dotnet-version: "11.0.x"
+          dotnet-version: "11.0.101"
 
       # --locked-mode fails the build if the committed packages.lock.json files
       # would change, making restores reproducible and tamper-evident.
