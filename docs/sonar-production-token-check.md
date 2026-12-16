@@ -36,8 +36,8 @@ vorhandene `NuGet no-upload rehearsal` benutzt `sonar-main` und würde die alten
 Tokens prüfen. Eine Änderung an `sonar-main` ist kein Ersatz.
 
 Die neuen User-Tokens der vier vorhandenen, eingeschränkten Projektkonten sind
-in beiden Produktions-Environments hinterlegt. Erstellung: 30. Oktober 2026;
-Ablauf: **29. November 2026**. Die alten Tokens und `sonar-main` wurden nicht
+in beiden Produktions-Environments hinterlegt. Erstellung: 30. Oktober 2026,
+erneuert am 16. Dezember 2026; Ablauf: **16. März 2027**. Die alten Tokens und `sonar-main` wurden nicht
 verändert. Aktuelle Secret-Metadaten vor dem Lauf prüfen; keine Werte ausgeben.
 
 ## Sequenzieller Betriebsplan nach dem Merge
