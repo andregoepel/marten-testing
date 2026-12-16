@@ -6,7 +6,7 @@
   "sonarUrl": "https://sonar.andregoepel.dev/",
   "project": "marten-testing",
   "serverId": "AA2DD71C-AaFDycIuQLOXJXX6YWNZ",
-  "toolRevision": "896603099b65d81e1ec0ed676c1f126cb8fad89b",
+  "toolRevision": "2064e0678ec1a956cf52618797feb5ec1428d689",
   "baselineAnalysisId": "e28d64b2-de9e-4bdf-b5c3-2bc47b15411b",
   "maximumRunAgeMinutes": 120,
   "evidenceLifetimeMinutes": 60,
@@ -210,7 +210,7 @@
     {
       "id": 320679895,
       "path": ".github/workflows/ci.yml",
-      "fileSha256": "749c6e1737f5adbb8a1312e6971b74d5ba5b91b4e4f1e59d4014effd0daee1e2",
+      "fileSha256": "ab4b9f70b1bb57657bc22c563f6316de5e7c1751aca8e67e2b6889aad159eb4d",
       "sharedPath": "",
       "sharedSha": "",
       "jobs": {
