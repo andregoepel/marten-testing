@@ -88,13 +88,13 @@
     {
       "language": "ipynb",
       "name": "Marten Library 1.0.0",
-      "activeRuleCount": 230,
+      "activeRuleCount": 229,
       "rulesUpdatedAt": "2026-10-25T13:48:36+08:00"
     },
     {
       "language": "java",
       "name": "Marten Library 1.0.0",
-      "activeRuleCount": 274,
+      "activeRuleCount": 258,
       "rulesUpdatedAt": "2026-10-25T13:48:37+08:00"
     },
     {
@@ -136,26 +136,8 @@
     {
       "language": "py",
       "name": "Marten Library 1.0.0",
-      "activeRuleCount": 232,
+      "activeRuleCount": 231,
       "rulesUpdatedAt": "2026-10-25T13:48:39+08:00"
-    },
-    {
-      "language": "ruby",
-      "name": "Marten Library 1.0.0",
-      "activeRuleCount": 9,
-      "rulesUpdatedAt": "2026-10-25T13:48:40+08:00"
-    },
-    {
-      "language": "rust",
-      "name": "Marten Library 1.0.0",
-      "activeRuleCount": 58,
-      "rulesUpdatedAt": "2026-10-25T13:48:40+08:00"
-    },
-    {
-      "language": "scala",
-      "name": "Marten Library 1.0.0",
-      "activeRuleCount": 8,
-      "rulesUpdatedAt": "2026-10-25T13:48:41+08:00"
     },
     {
       "language": "secrets",
