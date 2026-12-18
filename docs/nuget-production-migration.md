@@ -129,3 +129,13 @@ Die fehlenden historischen Ein-Tages-Archive bleiben eine ausdrücklich dokument
 Lücke. Die vorgesehene Aufbewahrung wird im Review auf 90 Tage abgestimmt; Gültigkeit
 und Sicherheitsprüfungen bleiben unverändert. Maßgeblich sind
 [Archivprotokoll und Grenzen](nuget-evidence-archive.md). Keine Veröffentlichung.
+
+## Nicht veröffentlichte Release-Tags vom Dezember 2026
+
+Die Tags `v2.0.0` bis `v2.0.3` haben kein NuGet-Paket. `v2.0.0` und `v2.0.1`
+scheiterten an abgelaufenen Produktions-Tokens (erneuert am 16. Dezember 2026).
+`v2.0.2` wies der Publisher ab, weil derselbe `main`-Commit bereits frühere
+Versuche trug. Die Preparation von `v2.0.3` wurde abgebrochen, weil ihre
+Readiness-Evidenz abgelaufen war. Nichts wurde hochgeladen. Je Versuch braucht
+es einen neuen `main`-Commit, eine frische Readiness und eine Freigabe innerhalb
+von 60 Minuten. Das erste veröffentlichte 2.x-Paket folgt unter einem neuen Tag.
