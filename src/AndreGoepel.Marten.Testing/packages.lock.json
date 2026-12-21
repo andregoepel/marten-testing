@@ -4,9 +4,9 @@
     "net11.0": {
       "Marten": {
         "type": "Direct",
-        "requested": "[10.3.0, )",
-        "resolved": "10.3.0",
-        "contentHash": "OqKM5o2Q6MHwii7dWW/0T+lwkYzMffAPA+4I3YR3gmk9g4mJQn4Aaxen5uQPxauxSV5q+VDI7RRDuejHpMDjXw==",
+        "requested": "[10.4.0, )",
+        "resolved": "10.4.0",
+        "contentHash": "DHUG73SNk8nD5RoYYbMHcfS24O9nEYTrdcohjj4kjC0RpiD5KB/luA/SGIAaMvSeSSG593ylXB0LD9WuSjhrwA==",
         "dependencies": {
           "JasperFx": "3.27.0",
           "JasperFx.Events": "3.27.0",
