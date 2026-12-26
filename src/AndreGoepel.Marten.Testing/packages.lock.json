@@ -4,15 +4,15 @@
     "net11.0": {
       "Marten": {
         "type": "Direct",
-        "requested": "[10.4.0, )",
-        "resolved": "10.4.0",
-        "contentHash": "DHUG73SNk8nD5RoYYbMHcfS24O9nEYTrdcohjj4kjC0RpiD5KB/luA/SGIAaMvSeSSG593ylXB0LD9WuSjhrwA==",
+        "requested": "[10.7.0, )",
+        "resolved": "10.7.0",
+        "contentHash": "NaCruJwgvmYMqiGRztY6hfRqm73juP3xPDzs2kmDGim/Lk22TjrHVRbkmHesTeFAaQHSYMsBQsBe6pYAdOR6gg==",
         "dependencies": {
-          "JasperFx": "3.27.0",
-          "JasperFx.Events": "3.27.0",
+          "JasperFx": "3.38.1",
+          "JasperFx.Events": "3.38.1",
           "Microsoft.IO.RecyclableMemoryStream": "3.0.1",
-          "Weasel.Postgresql": "10.2.0",
-          "Weasel.Storage": "10.2.0"
+          "Weasel.Postgresql": "10.5.0",
+          "Weasel.Storage": "10.5.0"
         }
       },
       "Testcontainers.PostgreSql": {
@@ -107,8 +107,8 @@
       },
       "JasperFx": {
         "type": "Transitive",
-        "resolved": "3.27.0",
-        "contentHash": "HAbDI/5d3TiuApusmtPf+WHkazyIlRmsgDJshIvYVLOPHHJ6pnr4zavlKFpLiZKIGb5YwxZUo8vxRXsWquv2fA==",
+        "resolved": "3.38.1",
+        "contentHash": "pJMOB6I8lnJyQiCjXKSO7jGnhkSL4E4o5fmKwvZYONmGwkw/oxMAai9dbCQtq201UBNtZGaNgIL+XraoNcZAxg==",
         "dependencies": {
           "FastExpressionCompiler": "6.0.0",
           "ImTools": "4.0.0",
@@ -122,10 +122,10 @@
       },
       "JasperFx.Events": {
         "type": "Transitive",
-        "resolved": "3.27.0",
-        "contentHash": "Pt6a8jWlP0KL/WTveK+miymXzeO0w14ou21t2IdYZ6R3kTvLLhBfiJMyllcQOD9RlZlSWrVZSVpziL6i4ec35Q==",
+        "resolved": "3.38.1",
+        "contentHash": "hY1y7wlgOR9VNofQxbJ3aUDdM+BmHDpISsTx2K/0O9GepE8S9/tCMcvV4ArQeUb2t8tZ8E/sfEdMC8QRzQJXzg==",
         "dependencies": {
-          "JasperFx": "3.27.0"
+          "JasperFx": "3.38.1"
         }
       },
       "Microsoft.Bcl.AsyncInterfaces": {
@@ -398,30 +398,30 @@
       },
       "Weasel.Core": {
         "type": "Transitive",
-        "resolved": "10.2.0",
-        "contentHash": "E7KSyFFOGheeoDYMmjhO5COy11UmQGs8s2WaJmJr3PFJD4XN1zrninI26c18hLbXnao2VmKjIdi8uc8k/n1tRA==",
+        "resolved": "10.5.0",
+        "contentHash": "RWYt+V3Eu+Rj0ignhnkLKQWJCxNh9o458iFqR5MGCn2yXxhy4oMMAQbFGXa+O3IxU1+F/j4XcWl9cfPW9qVlZw==",
         "dependencies": {
-          "JasperFx": "3.20.1"
+          "JasperFx": "3.33.0"
         }
       },
       "Weasel.Postgresql": {
         "type": "Transitive",
-        "resolved": "10.2.0",
-        "contentHash": "6Pmf3H7C08tJa/DRJbkkI+qveXirG45cl9cYTSmt/ppubDeSL0O+p4S7zs+V5uBLvR6JqVxOTTl1vNOoPhqU6w==",
+        "resolved": "10.5.0",
+        "contentHash": "bFqLDMJbTDsEJbgjxfdWUhS78KJCR6rTkalqxvCNAqXkNecGnIqm6ermzXoCSFjFpofmpASG8b/yRrMdh62ejw==",
         "dependencies": {
-          "JasperFx.Events": "3.20.1",
+          "JasperFx.Events": "3.33.0",
           "Npgsql": "11.0.0",
           "Npgsql.NetTopologySuite": "11.0.0",
-          "Weasel.Core": "10.2.0"
+          "Weasel.Core": "10.5.0"
         }
       },
       "Weasel.Storage": {
         "type": "Transitive",
-        "resolved": "10.2.0",
-        "contentHash": "9/1k3Yu+8tmPO/O8KxRw+RlwlgKh28NiE6jlaKu1IYuoR5HBawNpoChQzXklCmTfNbOhc6D3uAP5RmxkiQ/3bQ==",
+        "resolved": "10.5.0",
+        "contentHash": "W83o2pIddmhac02b7kMGQrWb2WR+YGOZly65rUuEHjhicQuy1UrXb5JYDXIbIeJIU89CIAdrwX2ZgfHHMJVDOA==",
         "dependencies": {
-          "JasperFx.Events": "3.20.1",
-          "Weasel.Core": "10.2.0"
+          "JasperFx.Events": "3.33.0",
+          "Weasel.Core": "10.5.0"
         }
       },
       "xunit.v3.common": {
